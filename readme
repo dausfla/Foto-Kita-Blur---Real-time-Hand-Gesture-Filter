@@ -1,4 +1,4 @@
-# 📸 Foto Kita Blur - Real-time Hand Gesture Filter
+📸 Foto Kita Blur - Real-time Hand Gesture Filter
 
 Aplikasi interaktif berbasis **Computer Vision** yang terinspirasi dari tren pop culture lagu *"Foto Kita Blur"* oleh Sal Priadi. Sistem ini menggunakan kamera secara *real-time* dan otomatis memberikan efek *Gaussian Blur* ketika mendeteksi 2 jari (pose peace/victory) tanpa perlu proses editing manual.
 
