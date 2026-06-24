@@ -1,0 +1,22 @@
+# 📸 Foto Kita Blur - Real-time Hand Gesture Filter
+
+Aplikasi interaktif berbasis **Computer Vision** yang terinspirasi dari tren pop culture lagu *"Foto Kita Blur"* oleh Sal Priadi. Sistem ini menggunakan kamera secara *real-time* dan otomatis memberikan efek *Gaussian Blur* ketika mendeteksi 2 jari (pose peace/victory) tanpa perlu proses editing manual.
+
+Projek ini dikembangkan menggunakan **Python**, **OpenCV**, dan **CVZone**.
+
+---
+
+## 🚀 Fitur
+* **Real-time Hand Tracking:** Mendeteksi gestur tangan secara instan menggunakan modul `cvzone`.
+* **Spesifik 2 Jari:** Mengunci deteksi khusus untuk jari telunjuk dan tengah (mengabaikan jempol).
+* **Automated Gaussian Blur:** Kamera otomatis blur saat mendeteksi 2 jari, dan kembali normal saat jari diturunkan.
+* **On-Screen Status:** Menampilkan jumlah jari aktif dan status kamera (*BLUR* / *NORMAL*).
+
+## 🛠️ Prasyarat & Instalasi
+
+1. Pastikan kamu sudah menginstal Python di komputermu.
+2. Clone repositori ini atau download kodenya.
+3. Instal library yang dibutuhkan melalui terminal:
+
+```bash
+pip install opencv-python cvzone
